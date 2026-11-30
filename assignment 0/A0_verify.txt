@@ -1,0 +1,12 @@
+== A0 verification ==
+-- host --
+MINGW64_NT-10.0-26300 Aroma-Gul-G11 3.6.7-fb42d713.x86_64 2026-03-29 11:44 UTC x86_64 Msys
+-- docker --
+Docker version 29.9.3, build 5457199
+Docker Compose version v5.7.1
+-- docker test --
+failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.
+-- git --
+git version 2.54.0.windows.1
+-- hypervisor --
+7.2.22r175245
